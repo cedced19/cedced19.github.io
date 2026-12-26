@@ -1,0 +1,23 @@
+# Dev environment, see README.md
+#
+# Start:            docker compose up
+# Build in _site:   docker compose run --rm website npm run build
+# Shell:            docker compose run --rm website bash
+
+services:
+  website:
+    build: .
+    image: cedced19/website-dev
+    init: true
+    # --force_polling: file changes made on Windows are not notified in the container
+    command: >
+      bundle exec jekyll serve --trace
+      --host 0.0.0.0 --force_polling --livereload
+    environment:
+      # Same dates as the published site
+      - TZ=Europe/Paris
+    ports:
+      - 127.0.0.1:4000:4000
+      - 127.0.0.1:35729:35729
+    volumes:
+      - .:/srv/site

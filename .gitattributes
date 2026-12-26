@@ -1,0 +1,3 @@
+# LF on Windows too: with CRLF, Jekyll does not find the end of the excerpts and
+# puts whole posts in the meta descriptions and in the feed
+* text=auto eol=lf
