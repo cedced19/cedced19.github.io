@@ -63,3 +63,4 @@ exclude:
    - vendor
    - Dockerfile
    - docker-compose.yml
+   - tmp

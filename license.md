@@ -3,6 +3,7 @@ layout: page
 title: License
 lang: en
 permalink: /license
+nav: false
 ---
 ## THE MIT LICENSE (MIT)
 
